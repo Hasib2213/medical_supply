@@ -1,0 +1,59 @@
+# Core Framework
+Django
+djangorestframework
+django-environ
+django-cors-headers
+
+# Database
+psycopg2-binary
+django-extensions
+
+# Authentication & Permissions
+djangorestframework-simplejwt
+django-filter
+
+# Payment Processing
+stripe
+
+# Task Queue
+celery
+redis
+
+# Email
+django-anymail[sendgrid]
+django-celery-email
+
+# Storage
+django-storages[s3]
+boto3
+
+# Image Processing
+Pillow
+
+# API Documentation
+drf-spectacular
+
+# Testing
+pytest
+pytest-django
+pytest-cov
+factory-boy
+faker
+
+# Code Quality
+black
+flake8
+isort
+pylint
+
+# Utilities
+python-dateutil
+requests
+pydantic
+
+# Logging & Monitoring
+sentry-sdk
+
+# Production Server
+gunicorn
+whitenoise
